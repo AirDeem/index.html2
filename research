@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpetual Tetteh | Portfolio</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#fdfcf8] text-slate-900">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-md border-b border-amber-100">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <!-- LOGO COLOR: Change 'bg-emerald-800' to change the green box -->
+                <div class="p-1.5 bg-emerald-800 rounded-lg text-white">
+                    <i data-lucide="leaf" class="w-5 h-5"></i>
+                </div>
+                <!-- YOUR NAME IN NAV: Change 'P. TETTEH' below -->
+                <span class="font-extrabold text-lg text-emerald-900 tracking-tight">P. TETTEH</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6 pt-32 pb-20">
+        
+        <!-- HERO SECTION (TOP PART) -->
+        <section class="flex flex-col lg:flex-row gap-16 items-center mb-24">
+            <div class="flex-1 space-y-6">
+                <!-- SUB-TITLE: Change 'Scientist & Conservationist' below -->
+                <h2 class="text-amber-800 font-bold text-sm uppercase tracking-widest">Scientist & Conservationist</h2>
+                
+                <!-- MAIN HEADING: Change the text inside the <h1> tag -->
+                <h1 class="text-5xl md:text-7xl font-black text-emerald-900 leading-tight">
+                    Advancing <span class="italic font-light text-amber-700">Bio-Science</span> In Africa.
+                </h1>
+                
+                <!-- YOUR BIO: Change the text inside the <p> tag below -->
+                <p class="text-lg text-slate-600 leading-relaxed max-w-xl font-medium">
+                    Perpetual Tetteh: Conservation Biologist specializing in the chemical ecology of disease vectors. Bridging botanical knowledge and public health.
+                </p>
+                
+                <!-- BUTTONS & LINKS -->
+                <div class="flex flex-wrap gap-4">
+                    <!-- CONTACT BUTTON: Change the email inside 'mailto:' -->
+                    <a href="mailto:perpetual.tetteh@example.com" class="bg-emerald-800 text-white px-8 py-4 rounded-2xl font-bold hover:bg-emerald-900 transition shadow-lg flex items-center gap-2">
+                        <i data-lucide="mail" class="w-5 h-5"></i> Contact Me
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESEARCH SECTION -->
+        <section class="bg-white p-10 md:p-16 rounded-[3rem] shadow-sm border border-amber-100 relative overflow-hidden">
+            <!-- BACKGROUND ICON (Decorative) -->
+            <div class="absolute -right-10 -bottom-10 text-emerald-50 opacity-10">
+                <i data-lucide="microscope" style="width: 200px; height: 200px;"></i>
+            </div>
+
+            <div class="relative z-10">
+                <h2 class="text-3xl font-black text-emerald-900 mb-6 flex items-center gap-3">
+                    <i data-lucide="book-open" class="text-amber-700"></i> Research Highlights
+                </h2>
+                <!-- RESEARCH TEXT: Change the text inside the <p> tag below -->
+                <p class="text-xl text-slate-600 leading-relaxed italic border-l-4 border-emerald-100 pl-6">
+                    "Behavioural Response of Aedes aegypti to Odours from Three Plant Materials" — Focused on identifying organic candidates for mosquito control through advanced olfactometry.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER: Change your name and location below -->
+    <footer class="py-10 text-center text-[10px] uppercase tracking-[0.4em] font-black text-slate-400">
+        © 2026 Perpetual Tetteh • Cape Coast, Ghana
+    </footer>
+
+    <!-- This script makes the icons work. Do not delete. -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
